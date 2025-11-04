@@ -1,0 +1,2 @@
+# Inferni-pages
+Latin
